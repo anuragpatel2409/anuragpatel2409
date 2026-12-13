@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090418,35:3b0764,70:7e22ce,100:c026d3&height=230&section=header&text=Anurag%20Patel&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Founder%20%40%20ARJM%20Software%20%7C%20NextGen%20Dev%20Club%20%7C%20Full-Stack%20%26%20AI%20Builder&descSize=16&descAlignY=60&descColor=f0abfc" width="100%" />
+  <img src="https://raw.githubusercontent.com/anuragpatel2409/anuragpatel2409/main/profile.png" width="150" style="border-radius: 50%; border: 4px solid #C026D3; margin-bottom: 12px;" alt="Anurag Patel" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090418,35:3b0764,70:7e22ce,100:c026d3&height=200&section=header&text=Anurag%20Patel&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Founder%20%40%20ARJM%20Software%20%7C%20NextGen%20Dev%20Club%20%7C%20Full-Stack%20%26%20AI%20Builder&descSize=15&descAlignY=60&descColor=f0abfc" width="100%" />
 </div>
-
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=E879F9&center=true&vCenter=true&width=720&lines=Building+Scalable+Web+Apps+%26+AI+Developer+Tools;Founder+%40+ARJM+Software+(SHM+SHOP+%26+SHMMART);Host+%40+NextGen+Dev+Club+%7C+Hackathon+Builder;Open+Source+Contributor+%26+Cloud+Enthusiast" alt="Typing SVG" />
