@@ -11,9 +11,9 @@
 <br/>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=7e22ce&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=FOLLOWERS&color=a855f7&style=for-the-badge&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER&label=TOTAL+STARS&color=c026d3&style=for-the-badge&logo=github" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=anuragpatel2409&label=PROFILE+VIEWS&color=7e22ce&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/anuragpatel2409?label=FOLLOWERS&color=a855f7&style=for-the-badge&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/anuragpatel2409?affiliations=OWNER&label=TOTAL+STARS&color=c026d3&style=for-the-badge&logo=github" alt="Stars" />
 </div>
 
 ---
@@ -48,15 +48,15 @@
 ### 📊 Live Cosmic GitHub Telemetry
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=false&bg_color=0d071e&title_color=f0abfc&icon_color=c084fc&text_color=f8fafc&border_color=7e22ce&ring_color=e879f9" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&background=0d071e&ring=e879f9&fire=d946ef&currStreakLabel=f0abfc&sideLabels=e9d5ff&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&border=7e22ce" height="175" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=anuragpatel2409&show_icons=true&hide_border=false&bg_color=0d071e&title_color=f0abfc&icon_color=c084fc&text_color=f8fafc&border_color=7e22ce&ring_color=e879f9" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anuragpatel2409&background=0d071e&ring=e879f9&fire=d946ef&currStreakLabel=f0abfc&sideLabels=e9d5ff&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8&border=7e22ce" height="175" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0d071e&title_color=f0abfc&text_color=f8fafc&border_color=7e22ce" height="165" alt="Top Languages" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=radical" height="165" alt="Profile Details" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anuragpatel2409&layout=compact&bg_color=0d071e&title_color=f0abfc&text_color=f8fafc&border_color=7e22ce" height="165" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anuragpatel2409&theme=radical" height="165" alt="Profile Details" />
 </div>
 
 ---
@@ -64,7 +64,7 @@
 ### 📈 Neural Commit Activity Wave
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=090418&color=e879f9&line=a855f7&point=38bdf8&area=true&hide_border=false&border_color=7e22ce" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anuragpatel2409&bg_color=090418&color=e879f9&line=a855f7&point=38bdf8&area=true&hide_border=false&border_color=7e22ce" width="100%" alt="Activity Graph" />
 </div>
 
 ---
